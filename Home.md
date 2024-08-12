@@ -1,5 +1,6 @@
 1.Creating Accounts<br/>
 2.Installing Docker Desktop<br/>
+![image](https://github.com/user-attachments/assets/c3b6ce8e-0f45-4ea2-8a95-617e4e857f4d)
 3.Creating Account in Docker Desktop<br/>
 ![image](https://github.com/user-attachments/assets/8d1663e1-8efb-4927-b098-910f5301a22b)
 4.Installing VScode and Python<br/>
