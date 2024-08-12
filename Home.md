@@ -22,7 +22,7 @@
 ![image](https://github.com/user-attachments/assets/1988297f-bd73-4228-ae94-b56fdeafdc57)<br/>
 ` Docker Search nginx`<br/>
 ![image](https://github.com/user-attachments/assets/7bd98b86-0318-45d1-8b03-2aa0d497ff62)<br/>
- `Docker pull` nginx<br/>
+ `Docker pull nginx`<br/>
 ![image](https://github.com/user-attachments/assets/da5e0dfb-04d7-417b-b331-391e082905ab)<br/>
 ` Docker images`<br/>
 ![image](https://github.com/user-attachments/assets/cb4bdad9-099d-4e56-8e5f-a16025213c4c)<br/>
@@ -32,7 +32,23 @@
 ![image](https://github.com/user-attachments/assets/a64e2cc1-7f5b-4631-9c07-3be177d80e10)<br/>
  `Docker rm `<br/>
 ![image](https://github.com/user-attachments/assets/17e7280e-fa52-434d-8799-b4a9f0271b94)<br/>
-Docker run -itd nginx<br/>
+`Docker run -itd nginx`<br/>
 ![image](https://github.com/user-attachments/assets/fd871256-e127-43c6-a89d-d24a1ee5bd16)<br/>
-
+`Docker run -i nginx`<br/>
+![image](https://github.com/user-attachments/assets/df9314c1-5840-4e3d-80c6-07ae1efb3ebc)<br/>
+`Docker run -d nginx` <br/>
+![image](https://github.com/user-attachments/assets/57d46d01-7c2b-4a1c-89a3-2e09739bc64a)<br/>
+`Docker run -t nginx `<br/>
+![image](https://github.com/user-attachments/assets/3667ed65-39aa-4873-9de1-b7669c0922d7)<br/>
+`Docker stop` <br/>
+![image](https://github.com/user-attachments/assets/2d24bc00-78a6-4ff0-86db-ea4155b25be5)<br/>
+`Docker restart` <br/>
+![image](https://github.com/user-attachments/assets/93d82579-b83d-4b09-9c44-5b5000f3112b)<br/>
+`Docker start` <br/>
+![image](https://github.com/user-attachments/assets/e819eb39-ff63-4492-9960-a1e59533c6b7)<br/>
+Docker logs<br/>
+![image](https://github.com/user-attachments/assets/948bf77d-9c17-43d4-a08f-728a4e438853)<br/>
+`Docker run -itd -p 80:80 nginx`<br/>
+![image](https://github.com/user-attachments/assets/e493023a-ff7a-4a2d-8593-7b244f01e98e)<br/>
+![image](https://github.com/user-attachments/assets/d36582c9-79b5-4ebc-80c4-4e842b0dccd3)<br/>
 
