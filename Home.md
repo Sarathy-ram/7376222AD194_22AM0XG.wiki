@@ -24,9 +24,12 @@
 ![image](https://github.com/user-attachments/assets/da5e0dfb-04d7-417b-b331-391e082905ab)<br/>
  Docker images<br/>
 ![image](https://github.com/user-attachments/assets/cb4bdad9-099d-4e56-8e5f-a16025213c4c)<br/>
- Docker ps
- Docker ps -a
-
+ Docker ps<br/>
+![image](https://github.com/user-attachments/assets/4d930e01-4f17-46b8-a57d-730e166363a8)<br/>
+ Docker ps -a<br/>
+![image](https://github.com/user-attachments/assets/a64e2cc1-7f5b-4631-9c07-3be177d80e10)<br/>
+ Docker rm <br/>
+![image](https://github.com/user-attachments/assets/17e7280e-fa52-434d-8799-b4a9f0271b94)<br/>
 
 
 
