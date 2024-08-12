@@ -32,6 +32,7 @@
 ![image](https://github.com/user-attachments/assets/a64e2cc1-7f5b-4631-9c07-3be177d80e10)<br/>
  `Docker rm `<br/>
 ![image](https://github.com/user-attachments/assets/17e7280e-fa52-434d-8799-b4a9f0271b94)<br/>
-
+Docker run -itd nginx<br/>
+![image](https://github.com/user-attachments/assets/fd871256-e127-43c6-a89d-d24a1ee5bd16)<br/>
 
 
