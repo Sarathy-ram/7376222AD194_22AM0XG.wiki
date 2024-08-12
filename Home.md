@@ -51,4 +51,8 @@ Docker logs<br/>
 `Docker run -itd -p 80:80 nginx`<br/>
 ![image](https://github.com/user-attachments/assets/e493023a-ff7a-4a2d-8593-7b244f01e98e)<br/>
 ![image](https://github.com/user-attachments/assets/d36582c9-79b5-4ebc-80c4-4e842b0dccd3)<br/>
-
+Flask Application<br/>
+![image](https://github.com/user-attachments/assets/72556b7b-4931-4072-b9d1-42332cba3992)<br/>
+Docker image build Run<br/>
+![image](https://github.com/user-attachments/assets/075c30d5-1d4d-4a99-9ea7-a00e25ac31a4)<br/>
+![image](https://github.com/user-attachments/assets/2d2f5435-3d67-43ea-be20-f9b29d98fd09)<br/>
