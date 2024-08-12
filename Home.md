@@ -24,6 +24,8 @@
 ![image](https://github.com/user-attachments/assets/da5e0dfb-04d7-417b-b331-391e082905ab)<br/>
  Docker images<br/>
 ![image](https://github.com/user-attachments/assets/cb4bdad9-099d-4e56-8e5f-a16025213c4c)<br/>
+ Docker ps
+ Docker ps -a
 
 
 
