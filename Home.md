@@ -20,6 +20,11 @@
 ![image](https://github.com/user-attachments/assets/1988297f-bd73-4228-ae94-b56fdeafdc57)<br/>
 ` Docker Search nginx`<br/>
 ![image](https://github.com/user-attachments/assets/7bd98b86-0318-45d1-8b03-2aa0d497ff62)<br/>
+ Docker pull nginx<br/>
+![image](https://github.com/user-attachments/assets/da5e0dfb-04d7-417b-b331-391e082905ab)<br/>
+ Docker images<br/>
+![image](https://github.com/user-attachments/assets/cb4bdad9-099d-4e56-8e5f-a16025213c4c)<br/>
+
 
 
 
