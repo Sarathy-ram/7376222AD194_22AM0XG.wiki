@@ -18,7 +18,8 @@
 ![image](https://github.com/user-attachments/assets/94855d8d-cd75-4de6-bd65-8149e27eca15)<br/>
 Docker logout<br/>
 ![image](https://github.com/user-attachments/assets/1988297f-bd73-4228-ae94-b56fdeafdc57)<br/>
-
+ Docker Search nginx<br/>
+![image](https://github.com/user-attachments/assets/7bd98b86-0318-45d1-8b03-2aa0d497ff62)<br/>
 
 
 
