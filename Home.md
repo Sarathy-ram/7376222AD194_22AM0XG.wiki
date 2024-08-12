@@ -12,6 +12,8 @@
 ![image](https://github.com/user-attachments/assets/f8d93dbf-a373-47d5-9cc6-942089217cc9)<br/>
 ` Docker Version`<br/>
 ![image](https://github.com/user-attachments/assets/c3b6ce8e-0f45-4ea2-8a95-617e4e857f4d)<br/>
+`Docker compose version`<br/>
+![image](https://github.com/user-attachments/assets/3238426f-3068-4bc8-9637-3b467ce88f83)<br/>
  `Docker --help`<br/>
 ![image](https://github.com/user-attachments/assets/832a8bf0-2e74-4f59-9931-0efaea67d8ee)<br/>
 ` Docker login`<br/>
@@ -20,15 +22,15 @@
 ![image](https://github.com/user-attachments/assets/1988297f-bd73-4228-ae94-b56fdeafdc57)<br/>
 ` Docker Search nginx`<br/>
 ![image](https://github.com/user-attachments/assets/7bd98b86-0318-45d1-8b03-2aa0d497ff62)<br/>
- Docker pull nginx<br/>
+ `Docker pull` nginx<br/>
 ![image](https://github.com/user-attachments/assets/da5e0dfb-04d7-417b-b331-391e082905ab)<br/>
- Docker images<br/>
+` Docker images`<br/>
 ![image](https://github.com/user-attachments/assets/cb4bdad9-099d-4e56-8e5f-a16025213c4c)<br/>
- Docker ps<br/>
+` Docker ps`<br/>
 ![image](https://github.com/user-attachments/assets/4d930e01-4f17-46b8-a57d-730e166363a8)<br/>
- Docker ps -a<br/>
+ `Docker ps -a`<br/>
 ![image](https://github.com/user-attachments/assets/a64e2cc1-7f5b-4631-9c07-3be177d80e10)<br/>
- Docker rm <br/>
+ `Docker rm `<br/>
 ![image](https://github.com/user-attachments/assets/17e7280e-fa52-434d-8799-b4a9f0271b94)<br/>
 
 
