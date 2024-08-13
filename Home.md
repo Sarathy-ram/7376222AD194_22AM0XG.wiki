@@ -73,3 +73,7 @@ Docker system prune<br/>
 ![image](https://github.com/user-attachments/assets/a410c099-01f7-4f16-855b-61289279641c)<br/>
 Docker history nginx<br/>
 ![image](https://github.com/user-attachments/assets/cc19221b-9f18-4153-b007-d11f19e7e683)<br/>
+docker pull rarthanaree9750/flask-hello-world<br/>
+![image](https://github.com/user-attachments/assets/846ed7c7-fb3d-421f-8a82-647d5e1d7a8a)<br/>
+Docker run -itd -p 7878:5000  rarthanaree9750/flask-hello-world<br/>
+![image](https://github.com/user-attachments/assets/45f9cf54-3036-4582-911a-1beac215b955)<br/>
