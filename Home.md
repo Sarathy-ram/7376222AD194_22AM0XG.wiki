@@ -54,5 +54,6 @@ Docker logs<br/>
 Flask Application<br/>
 ![image](https://github.com/user-attachments/assets/72556b7b-4931-4072-b9d1-42332cba3992)<br/>
 Docker image build Run<br/>
+`Docker run -itd -p 8888:5000 sarathyram96/flask-hello-world`<br/>
 ![image](https://github.com/user-attachments/assets/075c30d5-1d4d-4a99-9ea7-a00e25ac31a4)<br/>
 ![image](https://github.com/user-attachments/assets/2d2f5435-3d67-43ea-be20-f9b29d98fd09)<br/>
