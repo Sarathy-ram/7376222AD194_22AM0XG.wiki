@@ -83,6 +83,8 @@ Docker compose down<br/>
 ![image](https://github.com/user-attachments/assets/98266ac9-4753-454f-8a18-767247f0e506)<br/>
 Docker compose ps<br/>
 ![image](https://github.com/user-attachments/assets/dc68415b-8d7b-41f8-932b-f5488e0d4e21)<br/>
+Docker compose up -d<br/>
+![image](https://github.com/user-attachments/assets/251feb91-71b1-41f6-835c-923a7a6336fe)<br/>
 Docker compose restart<br/>
 ![image](https://github.com/user-attachments/assets/6f2178c8-c1da-435b-9d4b-1d64b5239d5f)<br/>
 Docker compose stop<br/>
