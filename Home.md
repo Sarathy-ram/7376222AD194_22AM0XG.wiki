@@ -91,4 +91,5 @@ Docker compose stop<br/>
 ![image](https://github.com/user-attachments/assets/416227a6-92ec-4744-9713-d99259eb0eca)<br/>
 Docker compose logs<br/>
 ![image](https://github.com/user-attachments/assets/e9628829-04d3-4d26-a8bb-dfc0d09218b5)<br/>
-
+RUNNING MACHINE LEARNING APPLICATION<br/>
+![image](https://github.com/user-attachments/assets/fe68dfde-de65-42ea-9786-95d7ceebf49e)<br/>
