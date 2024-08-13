@@ -57,3 +57,19 @@ Docker image build Run<br/>
 `Docker run -itd -p 8888:5000 sarathyram96/flask-hello-world`<br/>
 ![image](https://github.com/user-attachments/assets/075c30d5-1d4d-4a99-9ea7-a00e25ac31a4)<br/>
 ![image](https://github.com/user-attachments/assets/2d2f5435-3d67-43ea-be20-f9b29d98fd09)<br/>
+Docker save -o flaskapp.tar sarathyram96/flask-hello-world<br/>
+![image](https://github.com/user-attachments/assets/4dca0791-ca9f-47b3-a496-9c6c14d57b0b)<br/>
+Docker inspect sarathyram96/flask-hello-world<br/>
+![image](https://github.com/user-attachments/assets/3d11764b-9112-458c-8641-16e940d7a78d)<br/>
+docker exec -it 8fac25e7c036 /bin/bash<br/>
+![image](https://github.com/user-attachments/assets/245d42a1-f358-41b4-b340-66db3b107a81)<br/>
+Docker load -i flaskapp.tar<br/>
+![image](https://github.com/user-attachments/assets/af37fe71-5d68-4e58-8562-27acf7095500)<br/>
+Docker exec -it 8fac25e7c036 /bin/bash<br/>
+![image](https://github.com/user-attachments/assets/b9598982-5e40-474b-bb68-88f8f95a2a90)<br/>
+Docker rename <br/>
+![image](https://github.com/user-attachments/assets/9e272e54-91f2-4a02-ae8d-3bc78729136e)<br/>
+Docker system prune<br/>
+![image](https://github.com/user-attachments/assets/a410c099-01f7-4f16-855b-61289279641c)<br/>
+Docker history nginx<br/>
+![image](https://github.com/user-attachments/assets/cc19221b-9f18-4153-b007-d11f19e7e683)<br/>
