@@ -83,3 +83,10 @@ Docker compose down<br/>
 ![image](https://github.com/user-attachments/assets/98266ac9-4753-454f-8a18-767247f0e506)<br/>
 Docker compose ps<br/>
 ![image](https://github.com/user-attachments/assets/dc68415b-8d7b-41f8-932b-f5488e0d4e21)<br/>
+Docker compose restart<br/>
+![image](https://github.com/user-attachments/assets/6f2178c8-c1da-435b-9d4b-1d64b5239d5f)<br/>
+Docker compose stop<br/>
+![image](https://github.com/user-attachments/assets/416227a6-92ec-4744-9713-d99259eb0eca)<br/>
+Docker compose logs<br/>
+![image](https://github.com/user-attachments/assets/e9628829-04d3-4d26-a8bb-dfc0d09218b5)<br/>
+
