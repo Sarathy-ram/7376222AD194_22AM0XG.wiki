@@ -77,3 +77,9 @@ docker pull rarthanaree9750/flask-hello-world<br/>
 ![image](https://github.com/user-attachments/assets/846ed7c7-fb3d-421f-8a82-647d5e1d7a8a)<br/>
 Docker run -itd -p 7878:5000  rarthanaree9750/flask-hello-world<br/>
 ![image](https://github.com/user-attachments/assets/45f9cf54-3036-4582-911a-1beac215b955)<br/>
+Docker compose up<br/>
+![image](https://github.com/user-attachments/assets/28d014ba-cece-4cd8-bb4b-e3eb57b6dd3b)<br/>
+Docker compose down<br/>
+![image](https://github.com/user-attachments/assets/98266ac9-4753-454f-8a18-767247f0e506)<br/>
+Docker compose ps<br/>
+![image](https://github.com/user-attachments/assets/dc68415b-8d7b-41f8-932b-f5488e0d4e21)<br/>
