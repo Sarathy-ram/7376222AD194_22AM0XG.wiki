@@ -1,3 +1,5 @@
+# Pre requisite 
+
 1.Creating Accounts<br/>
 2.Installing Docker Desktop<br/>
 ![image](https://github.com/user-attachments/assets/c3b6ce8e-0f45-4ea2-8a95-617e4e857f4d)<br/>
@@ -7,7 +9,8 @@
 ![image](https://github.com/user-attachments/assets/83ab4d17-2337-484b-8c13-22cfe734ec78)<br/>
 5.Installing Python 3.12<br/>
 ![image](https://github.com/user-attachments/assets/88b023fb-a71a-4b43-9b11-07d84aa27457)<br/>
-6.Running Docker  CLI Commands<br/>
+#  Running Docker  CLI Commands<br/>
+
  `Docker info`<br/>
 ![image](https://github.com/user-attachments/assets/f8d93dbf-a373-47d5-9cc6-942089217cc9)<br/>
 ` Docker Version`<br/>
@@ -51,49 +54,49 @@ Docker logs<br/>
 `Docker run -itd -p 80:80 nginx`<br/>
 ![image](https://github.com/user-attachments/assets/e493023a-ff7a-4a2d-8593-7b244f01e98e)<br/>
 ![image](https://github.com/user-attachments/assets/d36582c9-79b5-4ebc-80c4-4e842b0dccd3)<br/>
-Flask Application<br/>
+# Flask Application<br/>
 ![image](https://github.com/user-attachments/assets/72556b7b-4931-4072-b9d1-42332cba3992)<br/>
-Docker image build Run<br/>
+# Docker image build Run<br/>
 `Docker run -itd -p 8888:5000 sarathyram96/flask-hello-world`<br/>
 ![image](https://github.com/user-attachments/assets/075c30d5-1d4d-4a99-9ea7-a00e25ac31a4)<br/>
 ![image](https://github.com/user-attachments/assets/2d2f5435-3d67-43ea-be20-f9b29d98fd09)<br/>
-Docker save -o flaskapp.tar sarathyram96/flask-hello-world<br/>
+`Docker save -o flaskapp.tar sarathyram96/flask-hello-world`<br/>
 ![image](https://github.com/user-attachments/assets/4dca0791-ca9f-47b3-a496-9c6c14d57b0b)<br/>
-Docker inspect sarathyram96/flask-hello-world<br/>
+`Docker inspect sarathyram96/flask-hello-world`<br/>
 ![image](https://github.com/user-attachments/assets/3d11764b-9112-458c-8641-16e940d7a78d)<br/>
-docker exec -it 8fac25e7c036 /bin/bash<br/>
+`docker exec -it 8fac25e7c036 /bin/bash`<br/>
 ![image](https://github.com/user-attachments/assets/245d42a1-f358-41b4-b340-66db3b107a81)<br/>
-Docker load -i flaskapp.tar<br/>
+`Docker load -i flaskapp.tar`<br/>
 ![image](https://github.com/user-attachments/assets/af37fe71-5d68-4e58-8562-27acf7095500)<br/>
-Docker exec -it 8fac25e7c036 /bin/bash<br/>
+`Docker exec -it 8fac25e7c036 /bin/bash`<br/>
 ![image](https://github.com/user-attachments/assets/b9598982-5e40-474b-bb68-88f8f95a2a90)<br/>
-Docker rename <br/>
+`Docker rename `<br/>
 ![image](https://github.com/user-attachments/assets/9e272e54-91f2-4a02-ae8d-3bc78729136e)<br/>
-Docker system prune<br/>
+`Docker system prune`<br/>
 ![image](https://github.com/user-attachments/assets/a410c099-01f7-4f16-855b-61289279641c)<br/>
-Docker history nginx<br/>
+`Docker history nginx`<br/>
 ![image](https://github.com/user-attachments/assets/cc19221b-9f18-4153-b007-d11f19e7e683)<br/>
-docker pull rarthanaree9750/flask-hello-world<br/>
+`docker pull rarthanaree9750/flask-hello-world`<br/>
 ![image](https://github.com/user-attachments/assets/846ed7c7-fb3d-421f-8a82-647d5e1d7a8a)<br/>
-Docker run -itd -p 7878:5000  rarthanaree9750/flask-hello-world<br/>
+`Docker run -itd -p 7878:5000  rarthanaree9750/flask-hello-world`<br/>
 ![image](https://github.com/user-attachments/assets/45f9cf54-3036-4582-911a-1beac215b955)<br/>
-Docker compose up<br/>
+`Docker compose up`<br/>
 ![image](https://github.com/user-attachments/assets/28d014ba-cece-4cd8-bb4b-e3eb57b6dd3b)<br/>
-Docker compose down<br/>
+`Docker compose down`<br/>
 ![image](https://github.com/user-attachments/assets/98266ac9-4753-454f-8a18-767247f0e506)<br/>
-Docker compose ps<br/>
+`Docker compose ps`<br/>
 ![image](https://github.com/user-attachments/assets/dc68415b-8d7b-41f8-932b-f5488e0d4e21)<br/>
-Docker compose up -d<br/>
+`Docker compose up -d`<br/>
 ![image](https://github.com/user-attachments/assets/251feb91-71b1-41f6-835c-923a7a6336fe)<br/>
-Docker compose restart<br/>
+`Docker compose restart`<br/>
 ![image](https://github.com/user-attachments/assets/6f2178c8-c1da-435b-9d4b-1d64b5239d5f)<br/>
-Docker compose stop<br/>
+`Docker compose stop`<br/>
 ![image](https://github.com/user-attachments/assets/416227a6-92ec-4744-9713-d99259eb0eca)<br/>
-Docker compose logs<br/>
+`Docker compose logs`<br/>
 ![image](https://github.com/user-attachments/assets/e9628829-04d3-4d26-a8bb-dfc0d09218b5)<br/>
-Docker file for Machine Learning Project
+# Docker file for Machine Learning Project
 
 ![image](https://github.com/user-attachments/assets/d0e81161-b98c-46fd-af09-96e589232e1a)
 
-RUNNING MACHINE LEARNING APPLICATION<br/>
+### RUNNING MACHINE LEARNING APPLICATION<br/>
 ![image](https://github.com/user-attachments/assets/fe68dfde-de65-42ea-9786-95d7ceebf49e)<br/>
