@@ -91,5 +91,9 @@ Docker compose stop<br/>
 ![image](https://github.com/user-attachments/assets/416227a6-92ec-4744-9713-d99259eb0eca)<br/>
 Docker compose logs<br/>
 ![image](https://github.com/user-attachments/assets/e9628829-04d3-4d26-a8bb-dfc0d09218b5)<br/>
+Docker file for Machine Learning Project
+
+![image](https://github.com/user-attachments/assets/d0e81161-b98c-46fd-af09-96e589232e1a)
+
 RUNNING MACHINE LEARNING APPLICATION<br/>
 ![image](https://github.com/user-attachments/assets/fe68dfde-de65-42ea-9786-95d7ceebf49e)<br/>
